@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Muktheshwar22/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Muktheshwar22/LeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1929-concatenation-of-array](https://github.com/Muktheshwar22/LeetCode/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -28,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Muktheshwar22/LeetCode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Muktheshwar22/LeetCode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
